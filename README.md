@@ -52,3 +52,7 @@ The log is written to `C:\OfficeRemovalLogs`.
 - User documents are not touched. Outlook PST/OST files are kept unless `-RemoveOutlookData` is used.
 - The Microsoft sign-in cache (`OneAuth`, `IdentityCache`) is cleared, so Teams and OneDrive may ask users to sign in again.
 - This is a forced removal tool. Use it at your own risk.
+
+## License
+
+[MIT](LICENSE)
