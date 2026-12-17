@@ -132,7 +132,7 @@ if (-not (Test-Path 'HKCR:\')) { New-PSDrive -Name HKCR -PSProvider Registry -Ro
 
 # Office MSI product codes end with 0000000FF1CE; in the Installer's "compressed GUID" form that is F01FEC
 $OfficeGuidPattern       = '\{[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-0000000FF1CE\}'
-$OfficeCompressedPattern = '^[0-9A-F]{20}F01FEC$'
+$OfficeCompressedPattern = '^[0-9A-F]{26}F01FEC$'
 $OfficeAppId             = '0ff1ce15-a989-479d-af46-f275c6370663'
 
 $PF   = $env:ProgramFiles
